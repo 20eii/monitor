@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#1A0F0F" android:padding="16dp">
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="Monitor Sistem - DATA REAL" android:textColor="#fff" android:textSize="22sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Bukan simulasi. Semua dibaca dari sensor / API Android hape ini." android:textColor="#FFB0B0" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btnRefresh" android:text="Refresh Sekarang" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"/>
+<TextView android:id="@+id/tvSuhu" android:textColor="#fff" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvBat" android:textColor="#fff" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvCpu" android:textColor="#fff" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvMem" android:textColor="#fff" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvStorage" android:textColor="#fff" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvJaringan" android:textColor="#fff" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvTraffic" android:textColor="#fff" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvInfo" android:textColor="#A5F3FC" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="Catatan: Android tidak punya sensor suhu CPU publik. Yang ditampilkan adalah suhu BATERAI (sensor beneran). Itu standar semua app monitor Android (CPU-Z, AccA, dll)." android:textColor="#9CA3AF" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout></ScrollView>
